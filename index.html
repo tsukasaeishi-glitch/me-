@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CWKBGUNG — Surreal Dark Museum &amp; Interactive Portfolio</title>
+  <meta
+    name="description"
+    content="Galeri seni digital &amp; kartu nama interaktif cwkbgung.cv — Every stroke has a story. Eksplorasi karya visual, desain antarmuka, dan kurasi kreatif."
+  />
+  <meta name="theme-color" content="#08080A" />
+
+  <!-- Open Graph / Digital Business Card Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://cwkbgung.cv/" />
+  <meta property="og:title" content="CWKBGUNG — Every Stroke Has a Story" />
+  <meta
+    property="og:description"
+    content="Masuki ruang pameran digital gelap cwkbgung.cv. Karya terpilih, catatan kurator, dan ruang kolaborasi."
+  />
+
+  <!-- Preconnect & Google Fonts: Cinzel, Playfair Display, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Subtle Museum Wall Film Grain & Global Cursor Spotlight -->
+  <div class="museum-grain" aria-hidden="true"></div>
+  <div class="cursor-spotlight" id="cursorSpotlight" aria-hidden="true"></div>
+  <canvas class="ambient-dust" id="ambientDust" aria-hidden="true"></canvas>
+
+  <!-- Minimalist Gallery Placard Header (non-intrusive, preserves 3-second instant immersion) -->
+  <header class="gallery-topbar" aria-label="Navigasi Galeri">
+    <a href="#entrance" class="brand-monogram" aria-label="Kembali ke Pintu Masuk Galeri">
+      <span class="monogram-ring">CB</span>
+      <span class="monogram-domain">cwkbgung.cv</span>
+    </a>
+    <nav class="gallery-nav">
+      <a href="#exhibition">Karya</a>
+      <a href="#curator">Kurator</a>
+      <a href="#guestbook">Undangan</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================================================================
+         BAGIAN 1: HERO SECTION — "PINTU MASUK GALERI" (THE ENTRANCE)
+         ================================================================ -->
+    <section id="entrance" class="hero-entrance" aria-label="Pintu Masuk Galeri">
+      <!-- Architectural Ambient Ceiling Spotlights -->
+      <div class="hero-cone hero-cone--center" aria-hidden="true"></div>
+      <div class="hero-cone hero-cone--left" aria-hidden="true"></div>
+      <div class="hero-cone hero-cone--right" aria-hidden="true"></div>
+
+      <!-- Back Layer: Monumental Exhibition Title -->
+      <div class="hero-layer hero-layer--back" data-depth="0.018">
+        <div class="hero-title-wrap">
+          <p class="hero-kicker">EXHIBITION NO. 01 &bull; CWKBGUNG.CV</p>
+          <h1 class="hero-display-title">
+            <span class="title-line">CWKBGUNG</span>
+          </h1>
+          <p class="hero-tagline">Every stroke has a story</p>
+          <p class="hero-subnote">
+            Galeri karya digital, eksperimen visual, dan arsitektur antarmuka dalam ruang kurasi gelap.
+          </p>
+        </div>
+      </div>
+
+      <!-- Middle Layer: 4 Tilted Floating Gold Frames -->
+      <div class="hero-layer hero-layer--frames" data-depth="0.045">
+        <button
+          type="button"
+          class="floating-frame floating-frame--tl"
+          data-work-id="nocturne-in-gold"
+          data-float-speed="4.2"
+          aria-label="Lihat karya Nocturne in Gold"
+        >
+          <div class="ornate-frame ornate-frame--mini">
+            <span class="corner-flourish corner-flourish--tl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--tr" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--bl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--br" aria-hidden="true"></span>
+            <div class="frame-mat">
+              <img
+                src="assets/art-01.webp"
+                alt="Cuplikan karya Nocturne in Gold"
+                width="360"
+                height="450"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+          <span class="floating-caption">I. Nocturne in Gold</span>
+        </button>
+
+        <button
+          type="button"
+          class="floating-frame floating-frame--tr"
+          data-work-id="the-silent-architect"
+          data-float-speed="4.8"
+          aria-label="Lihat karya The Silent Architect"
+        >
+          <div class="ornate-frame ornate-frame--mini">
+            <span class="corner-flourish corner-flourish--tl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--tr" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--bl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--br" aria-hidden="true"></span>
+            <div class="frame-mat">
+              <img
+                src="assets/art-02.webp"
+                alt="Cuplikan karya The Silent Architect"
+                width="360"
+                height="450"
+                fetchpriority="high"
+              />
+            </div>
+          </div>
+          <span class="floating-caption">II. The Silent Architect</span>
+        </button>
+
+        <button
+          type="button"
+          class="floating-frame floating-frame--bl"
+          data-work-id="echoes-of-velvet"
+          data-float-speed="5.1"
+          aria-label="Lihat karya Echoes of Velvet"
+        >
+          <div class="ornate-frame ornate-frame--mini">
+            <span class="corner-flourish corner-flourish--tl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--tr" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--bl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--br" aria-hidden="true"></span>
+            <div class="frame-mat">
+              <img
+                src="assets/art-03.webp"
+                alt="Cuplikan karya Echoes of Velvet"
+                width="360"
+                height="450"
+              />
+            </div>
+          </div>
+          <span class="floating-caption">III. Echoes of Velvet</span>
+        </button>
+
+        <button
+          type="button"
+          class="floating-frame floating-frame--br"
+          data-work-id="solstice-apparatus"
+          data-float-speed="4.5"
+          aria-label="Lihat karya Solstice Apparatus"
+        >
+          <div class="ornate-frame ornate-frame--mini">
+            <span class="corner-flourish corner-flourish--tl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--tr" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--bl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--br" aria-hidden="true"></span>
+            <div class="frame-mat">
+              <img
+                src="assets/art-04.webp"
+                alt="Cuplikan karya Solstice Apparatus"
+                width="360"
+                height="450"
+              />
+            </div>
+          </div>
+          <span class="floating-caption">IV. Solstice Apparatus</span>
+        </button>
+      </div>
+
+      <!-- Foreground Layer: Observer Silhouette for Depth of Field -->
+      <div class="hero-layer hero-layer--foreground" data-depth="0.085" aria-hidden="true">
+        <svg
+          class="observer-silhouette"
+          viewBox="0 0 1440 280"
+          preserveAspectRatio="xMidYMax slice"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <linearGradient id="silhouetteFade" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#050507" stop-opacity="0.88" />
+              <stop offset="100%" stop-color="#08080A" stop-opacity="1" />
+            </linearGradient>
+          </defs>
+          <!-- Subtle gallery floor horizon + seated/standing observer silhouettes -->
+          <path
+            fill="url(#silhouetteFade)"
+            d="M0,280 L0,238 C120,235 210,242 290,236 C305,234 316,204 323,174 C328,154 322,140 326,125 C329,112 340,104 352,106 C363,108 369,120 368,133 C367,147 362,158 369,176 C377,197 386,232 405,235 C520,243 660,242 840,240 C980,239 1045,236 1068,233 C1078,231 1084,192 1089,156 C1094,126 1089,108 1094,92 C1099,77 1112,70 1125,73 C1138,76 1144,90 1142,107 C1140,124 1134,136 1140,158 C1147,183 1157,228 1178,233 C1270,241 1365,236 1440,238 L1440,280 Z"
+          />
+          <!-- Gallery stanchion rope suggestion -->
+          <path
+            d="M0,252 Q360,268 720,255 T1440,252"
+            fill="none"
+            stroke="rgba(212, 175, 55, 0.14)"
+            stroke-width="1.2"
+          />
+        </svg>
+      </div>
+
+      <!-- Scroll Prompt -->
+      <a href="#exhibition" class="scroll-cue" aria-label="Gulir ke Ruang Pameran Karya">
+        <span class="scroll-cue__text">Masuki Ruang Pameran</span>
+        <span class="scroll-cue__line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- ================================================================
+         BAGIAN 2: RUANG PAMERAN KARYA (THE EXHIBITION / WORKS)
+         ================================================================ -->
+    <section id="exhibition" class="exhibition-section" aria-labelledby="exhibition-heading">
+      <div class="section-container">
+        <header class="section-header">
+          <span class="section-eyebrow">RUANG 01 &mdash; THE EXHIBITION</span>
+          <h2 id="exhibition-heading" class="section-title">Ruang Pameran Karya</h2>
+          <p class="section-lead">
+            Koleksi proyek pilihan yang memadukan estetika gelap, narasi visual, dan rekayasa interaktif.
+            Klik bingkai mana pun untuk menyingkap kisah di balik layar.
+          </p>
+          <div class="gold-divider" aria-hidden="true">
+            <span class="gold-divider__diamond"></span>
+          </div>
+        </header>
+
+        <!-- Staggered Asymmetrical Museum Gallery Grid -->
+        <div class="exhibition-gallery">
+          <!-- Karya 1 -->
+          <article class="gallery-piece gallery-piece--left" data-work-id="nocturne-in-gold">
+            <div class="piece-spotlight" aria-hidden="true"></div>
+            <figure class="piece-figure">
+              <button
+                type="button"
+                class="piece-trigger"
+                data-open-lightbox="nocturne-in-gold"
+                aria-label="Buka detail karya Nocturne in Gold"
+              >
+                <div class="ornate-frame">
+                  <span class="corner-flourish corner-flourish--tl" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--tr" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--bl" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--br" aria-hidden="true"></span>
+                  <span class="lens-flare" aria-hidden="true"></span>
+                  <div class="frame-mat">
+                    <div class="artwork-viewport">
+                      <img
+                        src="assets/art-01.webp"
+                        alt="Nocturne in Gold — Eksplorasi Web Interaktif dan Astrolab Digital"
+                        loading="lazy"
+                        width="720"
+                        height="900"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </button>
+
+              <figcaption class="museum-plaque">
+                <div class="plaque-meta">
+                  <span class="plaque-cat">CAT. 01</span>
+                  <span class="plaque-year">2026</span>
+                </div>
+                <h3 class="plaque-title">Nocturne in Gold</h3>
+                <p class="plaque-medium">Interactive Web Experience &bull; GSAP &amp; WebGL</p>
+                <p class="plaque-desc">
+                  Studi gerak kinetik yang menerjemahkan mekanisme astrolab klasik ke dalam ruang kanvas interaktif berbasis cahaya dan gravitasi kursor.
+                </p>
+                <button
+                  type="button"
+                  class="plaque-cta"
+                  data-open-lightbox="nocturne-in-gold"
+                >
+                  Baca Catatan Kurator <span aria-hidden="true">&rarr;</span>
+                </button>
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- Karya 2 (Staggered Offset Right) -->
+          <article class="gallery-piece gallery-piece--right gallery-piece--staggered" data-work-id="the-silent-architect">
+            <div class="piece-spotlight" aria-hidden="true"></div>
+            <figure class="piece-figure">
+              <button
+                type="button"
+                class="piece-trigger"
+                data-open-lightbox="the-silent-architect"
+                aria-label="Buka detail karya The Silent Architect"
+              >
+                <div class="ornate-frame">
+                  <span class="corner-flourish corner-flourish--tl" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--tr" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--bl" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--br" aria-hidden="true"></span>
+                  <span class="lens-flare" aria-hidden="true"></span>
+                  <div class="frame-mat">
+                    <div class="artwork-viewport">
+                      <img
+                        src="assets/art-02.webp"
+                        alt="The Silent Architect — Sistem Desain Monumen dan Arsitektur UI"
+                        loading="lazy"
+                        width="720"
+                        height="900"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </button>
+
+              <figcaption class="museum-plaque">
+                <div class="plaque-meta">
+                  <span class="plaque-cat">CAT. 02</span>
+                  <span class="plaque-year">2025</span>
+                </div>
+                <h3 class="plaque-title">The Silent Architect</h3>
+                <p class="plaque-medium">Design System &bull; Spatial Interface</p>
+                <p class="plaque-desc">
+                  Sistem desain editorial dengan kontras dramatis yang terinspirasi oleh rotunda batu gelap dan proporsi arsitektur klasik.
+                </p>
+                <button
+                  type="button"
+                  class="plaque-cta"
+                  data-open-lightbox="the-silent-architect"
+                >
+                  Baca Catatan Kurator <span aria-hidden="true">&rarr;</span>
+                </button>
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- Karya 3 -->
+          <article class="gallery-piece gallery-piece--left" data-work-id="echoes-of-velvet">
+            <div class="piece-spotlight" aria-hidden="true"></div>
+            <figure class="piece-figure">
+              <button
+                type="button"
+                class="piece-trigger"
+                data-open-lightbox="echoes-of-velvet"
+                aria-label="Buka detail karya Echoes of Velvet"
+              >
+                <div class="ornate-frame">
+                  <span class="corner-flourish corner-flourish--tl" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--tr" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--bl" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--br" aria-hidden="true"></span>
+                  <span class="lens-flare" aria-hidden="true"></span>
+                  <div class="frame-mat">
+                    <div class="artwork-viewport">
+                      <img
+                        src="assets/art-03.webp"
+                        alt="Echoes of Velvet — Visualisasi Generatif dan Eksperimen Audio-Visual"
+                        loading="lazy"
+                        width="720"
+                        height="900"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </button>
+
+              <figcaption class="museum-plaque">
+                <div class="plaque-meta">
+                  <span class="plaque-cat">CAT. 03</span>
+                  <span class="plaque-year">2025</span>
+                </div>
+                <h3 class="plaque-title">Echoes of Velvet</h3>
+                <p class="plaque-medium">Generative Art &bull; Canvas 2D</p>
+                <p class="plaque-desc">
+                  Lukisan generatif real-time yang mengubah frekuensi suara ambient menjadi sapuan tinta emas cair di atas kanvas beludru gelap.
+                </p>
+                <button
+                  type="button"
+                  class="plaque-cta"
+                  data-open-lightbox="echoes-of-velvet"
+                >
+                  Baca Catatan Kurator <span aria-hidden="true">&rarr;</span>
+                </button>
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- Karya 4 (Staggered Offset Right) -->
+          <article class="gallery-piece gallery-piece--right gallery-piece--staggered" data-work-id="solstice-apparatus">
+            <div class="piece-spotlight" aria-hidden="true"></div>
+            <figure class="piece-figure">
+              <button
+                type="button"
+                class="piece-trigger"
+                data-open-lightbox="solstice-apparatus"
+                aria-label="Buka detail karya Solstice Apparatus"
+              >
+                <div class="ornate-frame">
+                  <span class="corner-flourish corner-flourish--tl" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--tr" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--bl" aria-hidden="true"></span>
+                  <span class="corner-flourish corner-flourish--br" aria-hidden="true"></span>
+                  <span class="lens-flare" aria-hidden="true"></span>
+                  <div class="frame-mat">
+                    <div class="artwork-viewport">
+                      <img
+                        src="assets/art-04.webp"
+                        alt="Solstice Apparatus — Eksperimen Micro-Interaction dan Cahaya Optik"
+                        loading="lazy"
+                        width="720"
+                        height="900"
+                      />
+                    </div>
+                  </div>
+                </div>
+              </button>
+
+              <figcaption class="museum-plaque">
+                <div class="plaque-meta">
+                  <span class="plaque-cat">CAT. 04</span>
+                  <span class="plaque-year">2024</span>
+                </div>
+                <h3 class="plaque-title">Solstice Apparatus</h3>
+                <p class="plaque-medium">Creative Direction &bull; Micro-Interactions</p>
+                <p class="plaque-desc">
+                  Rangkaian eksperimen antarmuka optik yang mengeksplorasi pembiasan cahaya, kedalaman 3D, dan respons taktil di browser modern.
+                </p>
+                <button
+                  type="button"
+                  class="plaque-cta"
+                  data-open-lightbox="solstice-apparatus"
+                >
+                  Baca Catatan Kurator <span aria-hidden="true">&rarr;</span>
+                </button>
+              </figcaption>
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BAGIAN 3: TENTANG KREATOR (THE CURATOR / ABOUT ME)
+         ================================================================ -->
+    <section id="curator" class="curator-section" aria-labelledby="curator-heading">
+      <div class="section-container">
+        <header class="section-header">
+          <span class="section-eyebrow">RUANG 02 &mdash; THE CURATOR</span>
+          <h2 id="curator-heading" class="section-title">Tentang Kreator</h2>
+          <div class="gold-divider" aria-hidden="true">
+            <span class="gold-divider__diamond"></span>
+          </div>
+        </header>
+
+        <!-- Exhibition Catalog Style Card -->
+        <div class="catalog-card">
+          <div class="catalog-card__header">
+            <span>EXHIBITION CATALOG &bull; PROFILE</span>
+            <span>ARCHIVE REF. CB-2026</span>
+          </div>
+
+          <div class="catalog-card__body">
+            <!-- Oval Gold Frame Portrait -->
+            <div class="curator-portrait-col">
+              <div class="oval-frame">
+                <div class="oval-frame__inner">
+                  <img
+                    src="assets/curator-portrait.webp"
+                    alt="Potret artistik kreator di balik cwkbgung.cv"
+                    loading="lazy"
+                    width="540"
+                    height="680"
+                  />
+                </div>
+              </div>
+              <p class="portrait-caption">Kurator &amp; Kreator Visual &mdash; Indonesia</p>
+            </div>
+
+            <!-- Narrative & Skills -->
+            <div class="curator-info-col">
+              <p class="curator-role">CREATIVE TECHNOLOGIST &bull; DIGITAL ARTIST</p>
+              <h3 class="curator-name">CWKBGUNG</h3>
+
+              <div class="curator-narrative">
+                <p>
+                  Saya memandang peramban web bukan sekadar papan informasi, melainkan ruang pameran tempat
+                  tipografi, cahaya, dan kode saling berdialog. Berangkat dari ketertarikan pada atmosfer
+                  seni klasik dan rekayasa front-end modern, setiap proyek dirancang agar terasa hidup sejak
+                  detik pertama dilihat.
+                </p>
+                <p>
+                  Di balik <strong>cwkbgung.cv</strong>, saya mengeksplorasi persimpangan antara ilustrasi
+                  surreal, gerak sinematik yang ringan, serta desain antarmuka yang mengutamakan rasa dan presisi.
+                </p>
+              </div>
+
+              <div class="curator-divider" aria-hidden="true"></div>
+
+              <div class="curator-skills">
+                <h4 class="skills-heading">Keahlian &amp; Perangkat Kurasi</h4>
+                <ul class="skills-list" aria-label="Daftar keahlian dan tools">
+                  <li>Creative Direction</li>
+                  <li>HTML5 &amp; CSS3</li>
+                  <li>Vanilla JavaScript</li>
+                  <li>GSAP Motion</li>
+                  <li>UI / UX Design</li>
+                  <li>Digital Illustration</li>
+                  <li>Canvas &amp; Interactive Web</li>
+                  <li>Visual Storytelling</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="catalog-card__footer">
+            <span>CURATED AT CWKBGUNG.CV</span>
+            <span>AVAILABLE FOR SELECT COLLABORATIONS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BAGIAN 4: KARTU UNDANGAN & KONTAK (GUESTBOOK / CONTACT)
+         ================================================================ -->
+    <footer id="guestbook" class="guestbook-section" aria-labelledby="guestbook-heading">
+      <div class="section-container">
+        <div class="invitation-card">
+          <div class="invitation-border-inner">
+            <span class="corner-flourish corner-flourish--tl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--tr" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--bl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--br" aria-hidden="true"></span>
+
+            <div class="invitation-seal" aria-hidden="true">CB</div>
+            <p class="invitation-eyebrow">PRIVATE VIEWING &amp; GUESTBOOK</p>
+            <h2 id="guestbook-heading" class="invitation-title">Kartu Undangan Kolaborasi</h2>
+            <p class="invitation-copy">
+              Pintu galeri selalu terbuka untuk proyek kreatif, eksplorasi visual, diskusi desain,
+              atau sekadar menyapa sesama penikmat seni dan teknologi.
+            </p>
+
+            <!-- One-Click Copy Email Box -->
+            <div class="email-invite-box">
+              <span class="email-address" id="curatorEmail">hello@cwkbgung.cv</span>
+              <button
+                type="button"
+                class="copy-email-btn"
+                id="copyEmailBtn"
+                data-email="hello@cwkbgung.cv"
+                aria-label="Salin alamat email hello@cwkbgung.cv"
+              >
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                  <rect x="9" y="9" width="11" height="11" rx="2" />
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                </svg>
+                <span class="btn-label">Salin Email</span>
+              </button>
+            </div>
+            <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+
+            <!-- Minimalist Social Media Links -->
+            <nav class="social-links" aria-label="Tautan Media Sosial">
+              <a
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="Instagram"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <rect x="3" y="3" width="18" height="18" rx="5" />
+                  <circle cx="12" cy="12" r="4" />
+                  <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+                </svg>
+                <span>Instagram</span>
+              </a>
+
+              <a
+                href="https://github.com/tsukasaeishi-glitch"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="GitHub"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 19 4.77 5.07 5.07 0 0 0 18.91 1S17.73.65 15 2.48a13.38 13.38 0 0 0-6 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a
+                href="https://linkedin.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="social-link"
+                aria-label="LinkedIn"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z" />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+                <span>LinkedIn</span>
+              </a>
+            </nav>
+
+            <div class="invitation-colophon">
+              <span>&copy; 2026 CWKBGUNG.CV</span>
+              <span>&bull;</span>
+              <span>SURREAL DARK MUSEUM EDITION</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ================================================================
+       LIGHTBOX / MODAL DETAIL KARYA
+       ================================================================ -->
+  <div
+    class="lightbox-modal"
+    id="artworkLightbox"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="lightboxTitle"
+    hidden
+  >
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+
+    <div class="lightbox-dialog">
+      <button
+        type="button"
+        class="lightbox-close"
+        id="lightboxClose"
+        aria-label="Tutup tampilan detail karya"
+      >
+        <span aria-hidden="true">&times;</span>
+      </button>
+
+      <div class="lightbox-content">
+        <div class="lightbox-artwork-col">
+          <div class="ornate-frame ornate-frame--lightbox">
+            <span class="corner-flourish corner-flourish--tl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--tr" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--bl" aria-hidden="true"></span>
+            <span class="corner-flourish corner-flourish--br" aria-hidden="true"></span>
+            <div class="frame-mat">
+              <img id="lightboxImage" src="" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <div class="lightbox-story-col">
+          <div class="plaque-meta">
+            <span class="plaque-cat" id="lightboxCatalog">CAT. 01</span>
+            <span class="plaque-year" id="lightboxYear">2026</span>
+          </div>
+          <h3 class="lightbox-title" id="lightboxTitle">Judul Karya</h3>
+          <p class="lightbox-medium" id="lightboxMedium">Medium / Kategori</p>
+
+          <div class="curator-divider" aria-hidden="true"></div>
+
+          <h4 class="lightbox-story-label">Kisah di Balik Karya</h4>
+          <p class="lightbox-story" id="lightboxStory"></p>
+
+          <dl class="lightbox-details">
+            <div>
+              <dt>Peran</dt>
+              <dd id="lightboxRole">—</dd>
+            </div>
+            <div>
+              <dt>Teknologi</dt>
+              <dd id="lightboxStack">—</dd>
+            </div>
+          </dl>
+
+          <div class="lightbox-actions">
+            <a
+              id="lightboxProjectLink"
+              href="#guestbook"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="lightbox-link-btn"
+            >
+              Kunjungi Proyek <span aria-hidden="true">&nearr;</span>
+            </a>
+
+            <div class="lightbox-nav-arrows">
+              <button type="button" class="lightbox-nav-btn" id="lightboxPrev" aria-label="Karya sebelumnya">
+                &larr;
+              </button>
+              <button type="button" class="lightbox-nav-btn" id="lightboxNext" aria-label="Karya berikutnya">
+                &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification for Email Copy -->
+  <div class="museum-toast" id="museumToast" role="status" aria-live="polite" aria-hidden="true">
+    <span class="toast-dot" aria-hidden="true"></span>
+    <span id="toastMessage">Email disalin!</span>
+  </div>
+
+  <!-- GSAP 3 + ScrollTrigger via CDN (defer) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>
